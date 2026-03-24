@@ -8,3 +8,4 @@ Vous trouverez ci-après l'ensemble des opérations réalisables :
 * [Gestion des bulles](https://github.com/EPN-Argentan/OK-Data/wiki/Gestion-des-bulles)
 * [Écrire un scénario](https://github.com/EPN-Argentan/OK-Data/wiki/%C3%89crire-un-sc%C3%A9nario)
 * [Les points](https://github.com/EPN-Argentan/OK-Data/wiki/Les-points)
+* [Les dialogues](https://github.com/EPN-Argentan/OK-Data/wiki/Les-dialogues)
