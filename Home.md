@@ -10,3 +10,4 @@ Vous trouverez ci-après l'ensemble des opérations réalisables :
 * [Les points](https://github.com/EPN-Argentan/OK-Data/wiki/Les-points)
 * [Les dialogues](https://github.com/EPN-Argentan/OK-Data/wiki/Les-dialogues)
 * [Mini jeu : Algortihmes](https://github.com/EPN-Argentan/OK-Data/wiki/Mini-jeu-:-Algorithmes)
+* [Mini jeu : Prompt]()
