@@ -4,4 +4,4 @@ Le jeu a été réalisé sur le logiciel [Renpy](https://renpy.org/). Vous devre
 
 Vous trouverez ci-après l'ensemble des opérations réalisables :
 
-* [Implémenter du contenu (nouveau scénario)](/Implémenter du contenu (nouveau scénario))
+* [Implémenter du contenu (nouveau scénario)](https://github.com/EPN-Argentan/OK-Data/wiki/Impl%C3%A9menter-du-contenu-(nouveau-sc%C3%A9nario))
