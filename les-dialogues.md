@@ -1,4 +1,3 @@
-# Les dialogues
 ## Paroles
 Pour afficher une parole il suffit de créer un personnage émetteur (si celui-ci n'existe pas déjà) dans le fichier *script.rpy* :
 ```python
