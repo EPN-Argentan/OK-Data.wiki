@@ -1,4 +1,3 @@
-## Mini jeu du prompt
 Dans le jeu, dans l'embranchement du cadre photo, vous jouez à un jeu de prompting. Le but du jeu est de trouver le bon prompt.
 Si vous souhaitez éditer ce jeu, il suffit de vous rendre dans le fichier *scene_photoFrame.rpy*.
 
