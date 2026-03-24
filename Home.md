@@ -1,0 +1,6 @@
+Bienvenue dans le wiki du jeu Ok Data. Dans ce wiki vous retrouverez toutes les instructions pour modifier ou ajouter du contenu dans le jeu.
+
+Le jeu a été réalisé sur le logiciel [Renpy](https://renpy.org/). Vous devrez donc télécharger dans un premier temps le moteur de jeu.
+
+Vous trouverez ci-après l'ensemble des opérations réalisables :
+
