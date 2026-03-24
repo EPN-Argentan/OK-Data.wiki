@@ -1,4 +1,3 @@
-## Mini jeu de l'algorithme
 Le jeu de l'algorithme consiste à associer deux éléments (*clues*) pour révéler un indice.
 Pour ajouter des éléments à ce jeu, il vous suffit, dans un premier temps, de créer un ensemble d'éléments. Cet ensemble d'éléments dans comporter les deux éléments à associer ensemble et les autres ne servant qu'à être des leurres.
 Rendez-vous dans le script *scene_algorithm* et créez un screen comme ceci :
