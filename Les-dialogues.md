@@ -23,8 +23,7 @@ nomDuPersonnage_nvl "Le texte à faire dire à votre personnage"
 Si vous souhaité désactiver les autres boutons tant que un personnage parle au téléphone pour éviter de cliquer sur ces derniers à travers le téléphone il faudra ajouter aux boutons ce code :
 ```python
 imagebutton:
-...
-sensitive not mediateurDisplayMessage
+   sensitive not mediateurDisplayMessage
 ```
 
 ### Retirer les messages précédents
