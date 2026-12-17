@@ -37,11 +37,13 @@ call addPoints(value,key,condition, conditionValue, "losemessage", "winmessage",
 # losemessage = message to display if player lose points
 # winmessage = message to display if player earn points
 # labelNext = jump to the specify label if needed
+# loseAudioMessage = audio filename (without extension) to play when player lose points
+# winAudioMessage = audio filename (without extension) to play when player earn points
 ```
 Exemple d'usage de la fonction :
 ```python
-call addPoints(5,'point_sante',BluetoothState,True,"Vous n'avez pas désactivé le bluetooth", "Vous avez bien pensé à désactiver le bluetooth",tuto)
-# Si l'état du Bluetooth est activé alors ajoute 5 points et affiche "Vous avez bien pensé à désactiver le bluetooth" et sinon, retire 5 points et affiche "Vous n'avez pas désactivé le bluetooth puis jump au label tuto"
+call addPoints(5,'point_sante',BluetoothState,True,"Vous n'avez pas désactivé le bluetooth", "Vous avez bien pensé à désactiver le bluetooth",tuto, "audioDesactivezLeBluetooth", "audioVousAvezPensezALeDesactiver")
+# Si l'état du Bluetooth est activé alors ajoute 5 points, affiche "Vous avez bien pensé à désactiver le bluetooth" et lance le fichier audio "audioDesactivezLeBluetooth" et sinon, retire 5 points, affiche "Vous n'avez pas désactivé le bluetooth" puis jump au label tuto et lance le fichier audio "audioVousAvezPensezALeDesactiver"
 ```
 ## Splitter un message à afficher après un gain ou une perte de points
 Si votre message, gagnant ou perdant, est trop long, il risque de ne pas être totalement lisible. Pour éviter cela, il suffit d'ajouter dans les textes, à chaque fin d'un message : *"µ"*
