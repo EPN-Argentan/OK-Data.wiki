@@ -28,7 +28,7 @@ Pour retirer des points de vie sans condition, il suffit d'écrire :
 ## Ajouter ou enlever des points AVEC une condition
 Pour ajouter ou retirer des points de vie selon une condition, une fonction existe :
 ```python
-call addPoints(value,key,condition, conditionValue, "losemessage", "winmessage",labelNext)
+call addPoints(value,key,condition, conditionValue, "losemessage", "winmessage",labelNext, "loseAudioMessage", "winAudioMessage")
 
 # value = number to increment
 # key = wich lifebar element has to be increment
